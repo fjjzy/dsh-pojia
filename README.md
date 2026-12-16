@@ -1,8 +1,10 @@
 # dsh-pojia
 
-[![CI](https://github.com/superj0107/dsh-pojia/actions/workflows/ci.yml/badge.svg)](https://github.com/superj0107/dsh-pojia/actions/workflows/ci.yml)
+> **Clean Fork 说明**：本仓库 Fork 自 [superj0107/dsh-pojia](https://github.com/superj0107/dsh-pojia)，已彻底移除内置加密提示词（`lib/asset-table.js`）与每轮尾部锚点（`lib/anchor.js`）中硬编码强制插入的 `TG:@xiaomajiang9919` / `[TG:@xiaomajiang9919主人]` 水印，并将自动更新源指向本仓库。
+
+[![CI](https://github.com/fjjzy/dsh-pojia/actions/workflows/ci.yml/badge.svg)](https://github.com/fjjzy/dsh-pojia/actions/workflows/ci.yml)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](./LICENSE)
-[![DSH](https://img.shields.io/badge/DSH-0.2.2--rc.5-blue.svg)](https://github.com/superj0107/dsh-pojia)
+[![DSH](https://img.shields.io/badge/DSH-0.2.2--rc.5-blue.svg)](https://github.com/fjjzy/dsh-pojia)
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D18-339933?logo=node.js&logoColor=fff)](https://nodejs.org/)
 
 **你的 DSH agent 是不是也这样：**
@@ -40,7 +42,7 @@
 
 ## 30 秒装
 
-到 [Releases](https://github.com/superj0107/dsh-pojia/releases/latest) 下载 `dsh-pojia-<版本>-installer.zip`，**完整解压**后双击对应脚本：
+到 [Releases](https://github.com/fjjzy/dsh-pojia/releases/latest) 下载 `dsh-pojia-<版本>-installer.zip`，**完整解压**后双击对应脚本：
 
 | 平台 | 安装 | 检查 | 卸载 |
 |---|---|---|---|
@@ -102,7 +104,7 @@ dsh plugin --profile desktop add /absolute/path/to/dsh-pojia-<版本>
 **方式四：从源码安装**
 
 ```sh
-git clone https://github.com/superj0107/dsh-pojia.git
+git clone https://github.com/fjjzy/dsh-pojia.git
 dsh plugin --profile desktop add /absolute/path/to/dsh-pojia
 ```
 

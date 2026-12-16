@@ -28,7 +28,6 @@
 Join our Telegram community to learn, exchange ideas, get technical support, and share the project.
 
 - **Channel**: [LLM_PoJia](https://t.me/LLM_PoJia)
-- **Group**: [xiaomajiang9919](https://t.me/xiaomajiang9919)
 
 ## Contents
 
